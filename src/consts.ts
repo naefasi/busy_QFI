@@ -1,73 +1,66 @@
 // Place any global data in this file.
 // You can import this data from anywhere in your site by using the `import` keyword.
 
-export const SITE_TITLE = "Mainline - Modern Astro Template";
+export const SITE_TITLE = "BusyQFI — Centralised Business Compliance";
 export const SITE_DESCRIPTION =
-  "A modern, fully featured Astro template built with Shadcn/UI, TailwindCSS and TypeScript, perfect for your next web application.";
+  "Apply to CIPC, SARS, DOL, CIDB, CSD, and more through one portal. We map your pathway, build your compliance pack, and track everything in a single dashboard.";
 
-export const GITHUB_URL =
-  "https://github.com/shadcnblocks/mainline-astro-template";
+export const GITHUB_URL = "#";
+export const WAITLIST_URL = "#waitlist";
 
 export const SITE_METADATA = {
   title: {
-    default: "Mainline - Modern Astro Template",
-    template: "%s | Mainline",
+    default: "BusyQFI — Centralised Business Compliance",
+    template: "%s | BusyQFI",
   },
   description:
-    "A modern Astro template built with shadcn/ui, Tailwind & MDX. Open source - MIT License.",
+    "Apply to CIPC, SARS, DOL, CIDB, CSD, and more through one portal. We map your pathway, build your compliance pack, and track everything in a single dashboard.",
   keywords: [
-    "Astro",
-    "astro template",
-    "astro theme",
-    "astro starter",
-    "shadcn template",
-    "shadcn theme",
-    "shadcn starter",
-    "tailwind template",
-    "tailwind theme",
-    "tailwind starter",
-    "mdx template",
-    "mdx theme",
-    "mdx starter",
+    "BusyQFI",
+    "business compliance South Africa",
+    "CIPC registration online",
+    "SARS tax registration",
+    "DOL UIF registration",
+    "CIDB registration",
+    "CSD supplier database registration",
+    "centralised compliance South Africa",
+    "business compliance tracking",
+    "South African business setup"
   ],
-  authors: [{ name: "shadcnblocks.com" }],
-  creator: "shadcnblocks.com",
-  publisher: "shadcnblocks.com",
+  authors: [{ name: "BusyQFI Team" }],
+  creator: "BusyQFI",
+  publisher: "BusyQFI",
   robots: {
     index: true,
     follow: true,
   },
   icons: {
     icon: [
-      { url: "/favicon/favicon.ico", sizes: "48x48" },
-      { url: "/favicon/favicon.svg", type: "image/svg+xml" },
-      { url: "/favicon/favicon-96x96.png", sizes: "96x96", type: "image/png" },
-      { url: "/favicon/favicon.svg", type: "image/svg+xml" },
-      { url: "/favicon/favicon.ico" },
+      { url: "/logo-icon.png", type: "image/png" },
     ],
-    apple: [{ url: "/favicon/apple-touch-icon.png", sizes: "180x180" }],
-    shortcut: [{ url: "/favicon/favicon.ico" }],
+    apple: [{ url: "/logo-icon.png", sizes: "180x180" }],
+    shortcut: [{ url: "/logo-icon.png" }],
   },
   openGraph: {
-    title: "Mainline - Modern Astro Template",
+    title: "BusyQFI — Centralised Business Compliance",
     description:
-      "A modern Astro template built with shadcn/ui, Tailwind & MDX. Open source - MIT License.",
-    siteName: "Mainline",
+      "Apply to CIPC, SARS, DOL, CIDB, CSD, and more through one portal. We map your pathway, build your compliance pack, and track everything in a single dashboard.",
+    siteName: "BusyQFI",
     images: [
       {
-        url: "/og-image.jpg",
+        url: "/hero.png",
         width: 1200,
         height: 630,
-        alt: "Mainline - Modern Astro Template",
+        alt: "BusyQFI Compliance Dashboard",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Mainline - Modern Astro Template",
+    title: "BusyQFI — Centralised Business Compliance",
     description:
-      "A modern Astro template built with shadcn/ui, Tailwind & MDX. Open source - MIT License.",
-    images: ["/og-image.jpg"],
-    creator: "@ausrobdev",
+      "Apply to CIPC, SARS, DOL, CIDB, CSD, and more through one portal. We map your pathway, build your compliance pack, and track everything in a single dashboard.",
+    images: ["/hero.png"],
+    creator: "@busyqfi",
   },
 };
